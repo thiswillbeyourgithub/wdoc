@@ -25,6 +25,19 @@ MINIMAX_ENDPOINTS = {
 # https://platform.minimax.io/docs/api-reference/api-overview
 # https://platform.minimaxi.com/docs/api-reference/api-overview
 MINIMAX_MODELS = {
+    # https://platform.minimax.io/docs/pricing/overview
+    "minimax/MiniMax-M4": {
+        "litellm_provider": MINIMAX_PROVIDER,
+        "mode": "chat",
+        "max_tokens": 1_000_000,
+        "max_input_tokens": 1_000_000,
+        "max_output_tokens": 262_144,
+        "input_cost_per_token": 0.80 / 1_000_000,
+        "output_cost_per_token": 3.10 / 1_000_000,
+        "cache_read_input_token_cost": 0.05 / 1_000_000,
+        "supports_vision": True,
+        "supports_reasoning": True,
+    },
     "minimax/MiniMax-M3": {
         "litellm_provider": MINIMAX_PROVIDER,
         "mode": "chat",

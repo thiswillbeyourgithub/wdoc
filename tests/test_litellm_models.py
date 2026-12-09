@@ -29,6 +29,13 @@ def test_registers_minimax_models_with_current_metadata():
     extra_litellm_metadata.add_extra_models_metadata(fake_litellm)
 
     expected = {
+        "minimax/MiniMax-M4": {
+            "max_tokens": 1_000_000,
+            "max_output_tokens": 262_144,
+            "input_cost_per_token": 0.80 / 1_000_000,
+            "output_cost_per_token": 3.10 / 1_000_000,
+            "cache_read_input_token_cost": 0.05 / 1_000_000,
+        },
         "minimax/MiniMax-M3": {
             "max_tokens": 1_000_000,
             "input_cost_per_token": 0.6 / 1_000_000,
